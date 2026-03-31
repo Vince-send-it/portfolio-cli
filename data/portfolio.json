@@ -1,0 +1,22 @@
+[
+  {
+    "symbol": "AAPL",
+    "quantity": 10,
+    "price": 180
+  },
+  {
+    "symbol": "MSFT",
+    "quantity": 5,
+    "price": 410
+  },
+  {
+    "symbol": "TSLA",
+    "quantity": 2,
+    "price": 175
+  },
+  {
+    "symbol": "NVDA",
+    "quantity": 3.0,
+    "price": 900.0
+  }
+]
